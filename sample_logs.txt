@@ -1,0 +1,41 @@
+2026-02-13 16:48:43,661 | INFO | root | Binance Futures Testnet client initialized.
+2026-02-13 16:48:43,662 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 16:48:44,668 | ERROR | root | Binance API error: API-key format invalid.
+2026-02-13 16:48:44,668 | ERROR | root | APIError(code=-2014): API-key format invalid.
+2026-02-13 17:04:54,408 | INFO | root | Binance Futures Testnet client initialized.
+2026-02-13 17:04:54,409 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:04:55,430 | ERROR | root | Binance API error: Invalid API-key, IP, or permissions for action
+2026-02-13 17:04:55,430 | ERROR | root | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-13 17:06:01,071 | INFO | root | Binance Futures Testnet client initialized.
+2026-02-13 17:06:01,071 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:06:01,828 | ERROR | root | Binance API error: Invalid API-key, IP, or permissions for action
+2026-02-13 17:06:01,828 | ERROR | root | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-13 17:18:44,298 | INFO | root | Binance Futures Demo Testnet client initialized.
+2026-02-13 17:18:44,299 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:18:45,226 | ERROR | root | Unexpected error: BinanceRequestException: Invalid Response: ok
+2026-02-13 17:18:45,226 | ERROR | root | BinanceRequestException: Invalid Response: ok
+2026-02-13 17:22:03,663 | INFO | root | Binance Futures Testnet client initialized.
+2026-02-13 17:22:03,663 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:22:04,934 | ERROR | root | Binance API error: Invalid API-key, IP, or permissions for action
+2026-02-13 17:22:04,934 | ERROR | root | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-13 17:25:00,339 | INFO | root | Binance Futures Testnet client initialized.
+2026-02-13 17:25:00,339 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:25:01,313 | ERROR | root | Binance API error: Invalid API-key, IP, or permissions for action
+2026-02-13 17:25:01,313 | ERROR | root | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-13 17:26:30,097 | INFO | root | Binance Futures Demo Testnet client initialized.
+2026-02-13 17:26:30,097 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:26:31,017 | ERROR | root | Unexpected error: BinanceRequestException: Invalid Response: ok
+2026-02-13 17:26:31,017 | ERROR | root | BinanceRequestException: Invalid Response: ok
+2026-02-13 17:29:43,759 | INFO | root | Binance Futures Demo Testnet client initialized.
+2026-02-13 17:29:43,759 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:29:44,757 | ERROR | root | Unexpected error: BinanceRequestException: Invalid Response: ok
+2026-02-13 17:29:44,757 | ERROR | root | BinanceRequestException: Invalid Response: ok
+2026-02-13 17:38:49,878 | INFO | root | Binance Futures Demo Testnet client initialized.
+2026-02-13 17:38:49,878 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:38:50,870 | ERROR | root | Unexpected error: BinanceRequestException: Invalid Response: ok
+2026-02-13 17:38:50,870 | ERROR | root | BinanceRequestException: Invalid Response: ok
+2026-02-13 17:41:43,264 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.001
+2026-02-13 17:41:44,496 | ERROR | root | Binance API error: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-13 17:41:44,496 | ERROR | root | APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-13 17:42:32,393 | INFO | root | Placing MARKET order: BTCUSDT BUY 0.002
+2026-02-13 17:42:33,012 | INFO | root | Order response: {'orderId': 12242193880, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'JakcvRsE2saMea6WgRw3gt', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770984752832}
